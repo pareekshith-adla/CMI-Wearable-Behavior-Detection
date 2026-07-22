@@ -1,4 +1,18 @@
-# Detecting Body-Focused Repetitive Behaviors from Wearable Sensor Data
+# 🏥 Detecting Body-Focused Repetitive Behaviors from Wearable Sensor Data
+
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![LightGBM](https://img.shields.io/badge/Model-LightGBM-green)
+![Machine Learning](https://img.shields.io/badge/Machine-Learning-orange)
+![Healthcare AI](https://img.shields.io/badge/Domain-Healthcare-red)
+
+## ⭐ Project Highlights
+
+- Built a subject-aware machine learning pipeline for detecting Body-Focused Repetitive Behaviors (BFRBs).
+- Used leakage-safe GroupKFold validation to prevent subject-level data leakage.
+- Compared multiple wearable sensor modalities through an ablation study.
+- Developed a cost-sensitive LightGBM classifier for multiclass gesture recognition.
+- Achieved **0.7460 mean Composite F1 Score** on cross-validation.
+- Achieved **0.9516 Binary F1 Score** for BFRB detection.
 
 ## Project Overview
 
