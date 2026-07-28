@@ -14,6 +14,18 @@
 - Achieved **0.7460 mean Composite F1 Score** on cross-validation.
 - Achieved **0.9516 Binary F1 Score** for BFRB detection.
 
+  ## 📂 Repository Structure
+
+```text
+CMI-Wearable-Behavior-Detection/
+│
+├── CMI_Detect_Behavior_with_Sensor_Data.ipynb   # End-to-end machine learning pipeline
+├── README.md                                   # Project documentation
+├── requirements.txt                            # Python dependencies
+├── images/                                     # Figures and visualizations
+└── docs/                                       # Additional project documentation
+```
+
 ## Project Overview
 
 This project develops a machine learning pipeline to detect **Body-Focused Repetitive Behaviors (BFRBs)**, such as hair pulling, skin pinching, and scratching, using multimodal sensor data collected from a wrist-worn device.
